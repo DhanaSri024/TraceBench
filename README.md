@@ -52,6 +52,13 @@ TraceBench/
 │   ├── utils/
 │   └── server.js
 │
+├── screenshots/
+│   ├── dashboard.png
+│   ├── equipment.png
+│   ├── issues.png
+│   ├── login.png
+│   └── repair-passports.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -105,7 +112,7 @@ npm run dev
 
 ### 3. Configure the frontend
 
-Open a second terminal:
+Open a second terminal from the project root:
 
 ```bash
 cd client
@@ -123,9 +130,27 @@ The frontend API configuration currently uses:
 
 Make sure the backend is running before using the application.
 
-## Screenshots
+## Application Screenshots
 
-Application screenshots will be added here.
+### 1. Dashboard
+
+![TraceBench Dashboard](screenshots/dashboard.png)
+
+### 2. Equipment Management
+
+![Equipment Management](screenshots/equipment.png)
+
+### 3. Issue Management
+
+![Issue Management](screenshots/issues.png)
+
+### 4. Repair Passports
+
+![Repair Passports](screenshots/repair-passports.png)
+
+### 5. Login
+
+![TraceBench Login](screenshots/login.png)
 
 ## AI-Assisted Development Experience
 
@@ -133,7 +158,7 @@ AI tools were used as development assistance during selected implementation and 
 
 ### Code0 Development Activities
 
-Add 3–5 genuine activities completed using the Code0 VS Code extension.
+This section will document 3–5 genuine activities completed using the Code0 VS Code extension.
 
 For each activity, document:
 
@@ -142,7 +167,7 @@ For each activity, document:
 - **Independent verification:** What you personally checked or tested.
 - **Outcome:** What changed in the application.
 
-Do not list activities until you have actually performed and verified them.
+Only include activities that were actually performed and independently verified.
 
 ## Future Improvements
 
@@ -159,4 +184,4 @@ GitHub: [DhanaSri024](https://github.com/DhanaSri024)
 
 ## Repository
 
-[TraceBench on GitHub](https://github.com/DhanaSri024/TraceBench)
+[TraceBench on GitHub](https://github.com
