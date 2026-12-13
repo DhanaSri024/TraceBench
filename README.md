@@ -154,20 +154,20 @@ Make sure the backend is running before using the application.
 
 ## AI-Assisted Development Experience
 
-AI tools were used as development assistance during selected implementation and debugging activities. Generated suggestions were reviewed, tested, and validated against the application's actual behavior.
+AI tools were used as development assistance during selected implementation, debugging, and code-review activities. I directed the reviews, examined the suggestions, and used the findings to better understand the application's architecture and identify areas for improvement.
 
-### Code0 Development Activities
+### CodeZero Development Activities
 
-This section will document 3–5 genuine activities completed using the Code0 VS Code extension.
+CodeZero was used through the VS Code extension to perform the following repository reviews. These activities were review and analysis tasks; CodeZero was not instructed to modify application files.
 
-For each activity, document:
+| Activity | Task and how CodeZero helped | Review and outcome |
+|---|---|---|
+| 1. Repository Architecture Review | Asked CodeZero to examine the project structure, frontend, backend, database models, routes, controllers, and application workflow. | Reviewed the architecture overview and used it to understand how the React frontend communicates with the Express API and MongoDB database. |
+| 2. Authentication and Security Review | Asked CodeZero to inspect authentication, password hashing, JWT handling, protected routes, role permissions, and security practices. | Examined the security review findings and identified areas requiring further attention, including input validation, authentication protection, and token-handling practices. |
+| 3. Issue Assignment and Repair Workflow Review | Asked CodeZero to trace the complete workflow from issue reporting and technician assignment to repair passport creation, verification, and issue resolution. | Compared the workflow review with the application's implemented process and identified possible improvements in state transitions, verification rules, and consistency of database updates. |
+| 4. API Validation and Error-Handling Review | Asked CodeZero to inspect API routes and controllers for request validation, invalid IDs, duplicate records, database errors, and error-handling practices. | Reviewed the suggested findings and identified areas for further improvement in input validation, consistent API responses, and centralized error handling. |
 
-- **Task:** What you worked on.
-- **How Code0 helped:** What assistance it provided.
-- **Independent verification:** What you personally checked or tested.
-- **Outcome:** What changed in the application.
-
-Only include activities that were actually performed and independently verified.
+**My learning:** These reviews helped me understand the importance of checking both successful application workflows and possible failure cases. I used the findings as guidance for further testing and future improvements rather than treating every AI suggestion as a confirmed defect.
 
 ## Future Improvements
 
@@ -175,6 +175,7 @@ Only include activities that were actually performed and independently verified.
 - Equipment maintenance history reports.
 - Advanced analytics and visualizations.
 - Email notifications for assigned maintenance issues.
+- Stronger API validation and centralized error handling.
 
 ## Author
 
@@ -184,4 +185,4 @@ GitHub: [DhanaSri024](https://github.com/DhanaSri024)
 
 ## Repository
 
-[TraceBench on GitHub](https://github.com
+[TraceBench on GitHub](https://github.com/DhanaSri024/TraceBench)
